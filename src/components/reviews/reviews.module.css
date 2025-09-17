@@ -1,0 +1,84 @@
+.reviews {
+  padding-block: var(--size-43);
+  
+  @media (width > 1024px) {
+    height: 726px;
+  }
+
+  .reviewBar {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--size-22);
+    padding-inline: var(--size-20);
+    margin-bottom: var(--size-45);
+
+    @media (width > 768px) {
+      align-items: unset;
+      gap: unset;
+      height: 120.88px;
+    }
+
+    .title {
+      color: var(--color-secondary-200);
+
+      font-weight: 700;
+      font-size: 29.08px;
+      line-height: 36px;
+
+      margin-top: 9.5px;
+    }
+
+    .desc {
+      color: var(--color-neutral-100);
+      font-weight: 400;
+      font-size: 13.13px;
+      line-height: 20px;
+      text-align: center;
+      text-wrap: balance;
+      max-width: 70%;
+
+      @media (width > 768px) {
+        text-align: unset;
+      }
+    }
+
+    .tpImageFlat {
+      margin-bottom: 4px;
+    }
+
+    .tpImageBox {
+
+      @media (width > 768px) {
+        position: absolute;
+        right: var(--size-20);
+        top: 0;
+      }
+    }
+  }
+
+  .reviewList {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: var(--size-20);
+    padding-inline: var(--size-20);
+    
+    @media (width > 1024px) {
+      flex-direction: row;
+    }
+    
+    @media (width > 1280px) {
+      height: 367px;
+      padding-inline: 0;
+      gap: 59.66px;
+    }
+
+    .pic {
+    box-shadow: var(--shadow-review-item);
+    }
+  }
+}

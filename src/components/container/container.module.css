@@ -1,0 +1,5 @@
+.container {
+  width: clamp(375px, 100%, 1280px);
+  max-width: 1440px;
+  margin: auto;
+}
