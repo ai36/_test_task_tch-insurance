@@ -4,7 +4,7 @@
 
 ## Car Insurance LP
 [GitHub-repo link](https://github.com/ai36/_test_task_tch-insurance)\
-[Demo link](https://.vercel.app/)
+[Demo link](https://test-task-tch-insurance.vercel.app/)
 
 ## Setup
 
@@ -42,7 +42,7 @@ npm run build && npm start
 
 ![lighthouse.jpg](https://snipboard.io/IGeOWY.jpg)
 
-## Trade-offs /Decisions
+## Trade-offs / Decisions
 
 1. The layout only has one 1440 viewport. I designed the look myself.
 2. The input field validation is very basic; it can always be improved.
