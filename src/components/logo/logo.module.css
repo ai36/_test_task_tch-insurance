@@ -1,0 +1,9 @@
+.logo {
+  width: auto;
+  height: 32px;
+
+  @media (width > 768px) {
+    width: 227px;
+    height: 47px;
+  }
+}

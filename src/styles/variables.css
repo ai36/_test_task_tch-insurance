@@ -1,0 +1,39 @@
+:root {
+  --color-primary-200: #132f1e;
+  --color-primary-300: #183825;
+  --color-primary-400: #193a27;
+  --color-primary-500: #548268;
+  --color-primary-550: #597f69;
+  --color-primary-600: #00b34b;
+  --color-primary-700: #00d65a;
+
+  --color-secondary-200: #143863;
+  --color-secondary-900: #F2F8FF;
+
+  --color-neutral-100: #000000;
+  --color-neutral-200: #191919;
+  --color-neutral-600: #aaaaaa;
+  --color-neutral-900: #ffffff;
+
+  --size-10: 10px;
+  --size-17: 17px;
+  --size-20: 20px;
+  --size-22: 22px;
+  --size-30: 30px;
+  --size-35: 35px;
+  --size-38: 38px;
+  --size-41: 41px;
+  --size-43: 43px;
+  --size-45: 45px;
+  --size-50: 50px;
+  --size-70: 70px;
+  --size-80: 80px;
+
+  --radius-12: 12px;
+  --radius-16: 16px;
+
+  --shadow-primary-button: 0 0 41.1px #00be5045;
+  --shadow-review-item: 2px 4px 25px #B5B5B5A8;
+
+  --transition-duration: 0.2s;
+}
